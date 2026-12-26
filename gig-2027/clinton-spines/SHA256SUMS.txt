@@ -1,7 +1,9 @@
-c3f7cba36935a991e1c92b3501fbf85f8dc1bcfba96fff2601de2fc7e577f17c  Clinton-FRUS-Volume-VI-Working-Spine.docx
-ec3d93152df23855fc9a2dea0a42e2e14d09359c83b0f325845cbd778da76e88  Clinton-FRUS-Volume-VII-Working-Spine.docx
-fa241eb8a9ca2e15b1ecaa85f7c376a26bada71cb7f63ca61c86294fe09e9e9b  Clinton-FRUS-Volume-VIII-Working-Spine.docx
-20ebdb2d697ccf15f29e33ac1016fdabb1600fbde25f5b5bd64cb13bb50d525c  Clinton-Source-Register-OPEN-SIDE.csv
+8233b32b705276befda148d2174e09b3f2becad672f1a59b55b6406746547c7a  Clinton-FRUS-Volume-VI-Working-Spine.docx
+b52955698f8b9174a6cb4dda3938c61cbebc46b8d9190eab1219b73dac44bf56  Clinton-FRUS-Volume-VII-Working-Spine.docx
+57457169f20c549f2aef46b3e82ad0aaa6a4b08e99b0df4978698b2fc806c837  Clinton-FRUS-Volume-VIII-Working-Spine.docx
+43416397c6a4814525a44f81715ba54b7201c7c97aa26a80c7af24f1575f803b  Clinton-Source-Register-OPEN-SIDE.csv
 5e65f90e9621dcfb4ae1e0985e449ba5c27418ecacd4db51864e30e5fa1b84fa  packets/CL-VIII-001-1997-03-17-Helsinki.pdf
 6f0d7ea64971bc5ad2307de1c58c416e0bcf9363c5402ca802dddea6b18d9cc0  packets/CL-VIII-002-1997-03-19-Helsinki.pdf
 ca85f6b899301aab51c5bed9b6cbe624bb3380d42c7490129f2a541f4f8cda31  packets/CL-VII-029-1993-02-18-HEU-Agreement.pdf
+95a81aa508edf5a6c232a4fb9b4ed59858065bbc403aeaaff506a1ae867798db  packets/1998-07-22-Necheles-McInerney-to-Gensler-packet.pdf
+da32449507ac314c66dbf8ffefa4da8daee8b45ffaba2458f5cbae162acf30cf  packets/1998-07-22-Gensler-to-Rubin-Summers-packet.pdf

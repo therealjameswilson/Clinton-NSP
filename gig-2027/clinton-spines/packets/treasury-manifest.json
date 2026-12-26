@@ -1,0 +1,34 @@
+[
+  {
+    "key": "CL-VIII-036",
+    "filename": "1998-07-22-Necheles-McInerney-to-Gensler-packet.pdf",
+    "url": "https://www.govinfo.gov/content/pkg/CHRG-106hhrg64028/pdf/CHRG-106hhrg64028.pdf#page=42",
+    "source_note": "Department of the Treasury, memorandum from Peter C. Necheles, Senior Advisor (Government Financial Policy), and Robert A. McInerney, Assistant General Counsel (Banking and Finance), to Gary Gensler, Assistant Secretary (Financial Markets), July 22, 1998, “Treasury Approval of the Privatization of the United States Enrichment Corporation through an Initial Public Offering.” Reproduced in U.S. House of Representatives, Committee on Commerce, Subcommittee on Oversight and Investigations, Privatization of the U.S. Enrichment Corporation and Its Impact on the Domestic Uranium Industry, hearing, April 13, 2000, Serial No. 106–129 (Washington: GPO, 2000), CHRG-106hhrg64028, printed pp. 38–47, PDF pp. 42–51. No original archival series, box, folder or custody established.",
+    "source_page_span": [
+      42,
+      51
+    ],
+    "packet_pages": 11,
+    "sha256": "95a81aa508edf5a6c232a4fb9b4ed59858065bbc403aeaaff506a1ae867798db",
+    "witness": "Ten-page memorandum body, signatures on first page; handwritten approval mark under determination on original p. 2. Referenced exhibits and attachments are absent from this ten-page reproduction; whether elsewhere in hearing or original file requires further check. On pp. 6–7 Treasury reports its understanding of Berger’s advice; this is not Berger’s own memorandum.",
+    "proposed_treatment": "B — compare with the Gensler decision memorandum. Candidate supports statutory, fiscal and interagency rationale; avoid duplicating common text.",
+    "status": "Public congressionally reproduced facsimile, verified complete memorandum body; original archive locator unresolved.",
+    "parent_sha256": "6799ef05813aaa61a8d38084169f99c7d734cfa15b65de3b406fa340299cb52a"
+  },
+  {
+    "key": "CL-VIII-039",
+    "filename": "1998-07-22-Gensler-to-Rubin-Summers-packet.pdf",
+    "url": "https://www.govinfo.gov/content/pkg/CHRG-106hhrg64028/pdf/CHRG-106hhrg64028.pdf#page=39",
+    "source_note": "Department of the Treasury, memorandum from Gary Gensler, Assistant Secretary (Financial Markets), through John D. Hawke, Jr., Under Secretary (Domestic Finance), to Secretary Robert Rubin and Deputy Secretary Lawrence Summers, July 22, 1998, “Sale of the United States Enrichment Corporation.” Reproduced in U.S. House of Representatives, Committee on Commerce, Subcommittee on Oversight and Investigations, Privatization of the U.S. Enrichment Corporation and Its Impact on the Domestic Uranium Industry, hearing, April 13, 2000, Serial No. 106–129 (Washington: GPO, 2000), CHRG-106hhrg64028, printed pp. 35–37, PDF pp. 39–41. Original archival custody, series, box and folder not established.",
+    "source_page_span": [
+      39,
+      41
+    ],
+    "packet_pages": 4,
+    "sha256": "da32449507ac314c66dbf8ffefa4da8daee8b45ffaba2458f5cbae162acf30cf",
+    "witness": "Three-page memorandum body; “Close Hold” original handling mark, signed/initialed routing markings, and a check adjacent to Approve (without attribution) on original p. 1. The National Security section on p. 3 reports Treasury’s understanding of an NSC recommendation and State concurrence. No inference that the President approved the transaction from this alone.",
+    "proposed_treatment": "A — proposed essential candidate for compiler review: marked decision on privatization, alternatives and national-security/HEU concerns. Compare earlier conditional decision and original presidential/NSC advice.",
+    "status": "Public congressionally reproduced facsimile, verified complete memorandum body; original archive locator unresolved.",
+    "parent_sha256": "6799ef05813aaa61a8d38084169f99c7d734cfa15b65de3b406fa340299cb52a"
+  }
+]
