@@ -1,0 +1,4 @@
+336049bdc8573ffa6521dfea1cb09550e11a3d787abe8b78781b8b563cac09c6  Clinton-FRUS-Volume-VI-Working-Spine.docx
+19860e03f1d6f16a3211468a4cce5e1a3ae6195ba4e0c4b2cf8af387d4dcfb9d  Clinton-FRUS-Volume-VII-Working-Spine.docx
+166cea1da21c91b22a73c117caa94bf2457f9d81b33d51bb761974bf5bae3767  Clinton-FRUS-Volume-VIII-Working-Spine.docx
+3b51f687670ccb7b4e0be1dac56719f79939170dd37b3075fff09947c6be0ccc  Clinton-Source-Register-OPEN-SIDE.csv
