@@ -2,3 +2,5 @@
 19860e03f1d6f16a3211468a4cce5e1a3ae6195ba4e0c4b2cf8af387d4dcfb9d  Clinton-FRUS-Volume-VII-Working-Spine.docx
 166cea1da21c91b22a73c117caa94bf2457f9d81b33d51bb761974bf5bae3767  Clinton-FRUS-Volume-VIII-Working-Spine.docx
 3b51f687670ccb7b4e0be1dac56719f79939170dd37b3075fff09947c6be0ccc  Clinton-Source-Register-OPEN-SIDE.csv
+5e65f90e9621dcfb4ae1e0985e449ba5c27418ecacd4db51864e30e5fa1b84fa  packets/CL-VIII-001-1997-03-17-Helsinki.pdf
+6f0d7ea64971bc5ad2307de1c58c416e0bcf9363c5402ca802dddea6b18d9cc0  packets/CL-VIII-002-1997-03-19-Helsinki.pdf

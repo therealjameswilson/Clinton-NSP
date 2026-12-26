@@ -1,0 +1,30 @@
+[
+  {
+    "key": "CL-VIII-001",
+    "filename": "CL-VIII-001-1997-03-17-Helsinki.pdf",
+    "selected_parent_pages": [
+      30,
+      34
+    ],
+    "packet_pages": 6,
+    "sha256": "5e65f90e9621dcfb4ae1e0985e449ba5c27418ecacd4db51864e30e5fa1b84fa",
+    "source_note": "Clinton Library, Clinton Presidential Records, National Security Council, Records Management, OA/Box Number 3624, Trip Book-POTUS Trip to Helsinki for Clinton/Yeltsin Summit, March 20–21, 1997 [1]. Secret. The information memorandum (“Scope Paper: Your Meeting with President Yeltsin”), control number 1452, bears Berger’s initial or signature mark. Pages 3–5 are stamped “THE PRESIDENT HAS SEEN,” dated March 25, 1997, and “PHOTOCOPY WJC HANDWRITING.”",
+    "source_url": "https://www.clintonlibrary.gov/sites/default/files/finding_aids_a_z/2026-04/2016-0140-M-A.pdf#page=30",
+    "parent_sha256": "88aaf21b4fe1a676127a6128419d5bfa7d554bb49427b7dbe4e9a0da5119f015",
+    "status": "Public-release archival scan; 5 source pages and appended provenance; proposed B, further comparison before selection."
+  },
+  {
+    "key": "CL-VIII-002",
+    "filename": "CL-VIII-002-1997-03-19-Helsinki.pdf",
+    "selected_parent_pages": [
+      161,
+      165
+    ],
+    "packet_pages": 6,
+    "sha256": "6f0d7ea64971bc5ad2307de1c58c416e0bcf9363c5402ca802dddea6b18d9cc0",
+    "source_note": "Clinton Library, Clinton Presidential Records, National Security Council, Records Management, OA/Box Number 3624, Trip Book-POTUS Trip to Helsinki for Clinton/Yeltsin Summit, March 20–21, 1997 [3]. Secret; Nodis. The copy bears a photocopy marking referring to WJC handwriting on pages 2–4.",
+    "source_url": "https://www.clintonlibrary.gov/sites/default/files/finding_aids_a_z/2026-04/2016-0140-M-A.pdf#page=161",
+    "parent_sha256": "88aaf21b4fe1a676127a6128419d5bfa7d554bb49427b7dbe4e9a0da5119f015",
+    "status": "Public-release archival scan; 5 source pages and appended provenance; proposed B, further comparison before selection."
+  }
+]
