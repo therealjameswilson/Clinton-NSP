@@ -1,7 +1,7 @@
-8233b32b705276befda148d2174e09b3f2becad672f1a59b55b6406746547c7a  Clinton-FRUS-Volume-VI-Working-Spine.docx
-b52955698f8b9174a6cb4dda3938c61cbebc46b8d9190eab1219b73dac44bf56  Clinton-FRUS-Volume-VII-Working-Spine.docx
-57457169f20c549f2aef46b3e82ad0aaa6a4b08e99b0df4978698b2fc806c837  Clinton-FRUS-Volume-VIII-Working-Spine.docx
-43416397c6a4814525a44f81715ba54b7201c7c97aa26a80c7af24f1575f803b  Clinton-Source-Register-OPEN-SIDE.csv
+befcf059a72c2ac10e885da28f31f8c91c0cbba32b8d630aa601f5fee542ada1  Clinton-FRUS-Volume-VI-Working-Spine.docx
+8f6aec9c24a3a3a5ab2f878f9fcea0492e7ea853449edba73a19b7867ee8c57b  Clinton-FRUS-Volume-VII-Working-Spine.docx
+0c949670075495eca53290f9bc9c281a3d7406a26fd877411d32be27098fcc19  Clinton-FRUS-Volume-VIII-Working-Spine.docx
+cc89bd1e1185661ec57cd8b3c02d3d5b646d682a60fef03c5937608ece88f969  Clinton-Source-Register-OPEN-SIDE.csv
 5e65f90e9621dcfb4ae1e0985e449ba5c27418ecacd4db51864e30e5fa1b84fa  packets/CL-VIII-001-1997-03-17-Helsinki.pdf
 6f0d7ea64971bc5ad2307de1c58c416e0bcf9363c5402ca802dddea6b18d9cc0  packets/CL-VIII-002-1997-03-19-Helsinki.pdf
 ca85f6b899301aab51c5bed9b6cbe624bb3380d42c7490129f2a541f4f8cda31  packets/CL-VII-029-1993-02-18-HEU-Agreement.pdf

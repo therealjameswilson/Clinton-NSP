@@ -9,3 +9,5 @@ Revision 3 added dedicated self-contained chronological compilations to VII and 
 Revision 4: CL-VII-029 is upgraded to the checked signed English facsimile and provenance packet. Three distinct Volume VIII leads added; 119 chronological entries, 35 scan-checked working sheets. Earlier codes and the verified Helsinki packets remain.
 
 Revision 5: two separate July 22, 1998 Treasury decision bodies verified from the April 13, 2000 hearing, CL-VIII-036 upgraded and CL-VIII-039 added; CL-VIII-040 June 28 decision remains a retrieval target. 121 entries, 37 scan-checked sheets. All prior packets remain.
+
+Revision 6: Volume VI adds five public-source research/context leads (Aspin Bottom-Up Review decision and four annual reports) and archival discovery lanes for Aspin, Perry and Cohen. 126 entries, 37 scan-checked sheets. Private research copies and links are excluded; previous selections and PDF packets are unchanged.
