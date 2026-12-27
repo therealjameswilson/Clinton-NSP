@@ -1,7 +1,7 @@
 d6a0d3a05df58122df018f0261b6f27315af2150cbd8ece9d54f1fee609afb26  Clinton-FRUS-Volume-VI-Working-Spine.docx
 8f6aec9c24a3a3a5ab2f878f9fcea0492e7ea853449edba73a19b7867ee8c57b  Clinton-FRUS-Volume-VII-Working-Spine.docx
 523d1fbf3b929c8ea87343c632e1a0bef8231cda30fb33671f144e1b85c7878e  Clinton-FRUS-Volume-VIII-Working-Spine.docx
-a44a8df499c7ca7ac3bd844b4bffe52a49f10b8d3bd757ab1ca5d0b958dbc4cb  Clinton-Source-Register-OPEN-SIDE.csv
+ce07b3e9451a68af1eefccdd2eb567fdc6da46952ca3ad97e0b667bd895da7b8  Clinton-Source-Register-OPEN-SIDE.csv
 5e65f90e9621dcfb4ae1e0985e449ba5c27418ecacd4db51864e30e5fa1b84fa  packets/CL-VIII-001-1997-03-17-Helsinki.pdf
 6f0d7ea64971bc5ad2307de1c58c416e0bcf9363c5402ca802dddea6b18d9cc0  packets/CL-VIII-002-1997-03-19-Helsinki.pdf
 ca85f6b899301aab51c5bed9b6cbe624bb3380d42c7490129f2a541f4f8cda31  packets/CL-VII-029-1993-02-18-HEU-Agreement.pdf
@@ -15,3 +15,6 @@ da32449507ac314c66dbf8ffefa4da8daee8b45ffaba2458f5cbae162acf30cf  packets/1998-0
 a4ba435a9f05a4c07a145914591b8169c52619b617a9d46a369f104ebf4eae16  packets/GIG-2027-CL-VI-1994-08-18-Deutch-DRB-Options-Annotation-Sheets.docx
 904a2cf32630800d57d317ff33feaba4d2845e83157309e08eb459ef8f19cda2  packets/GIG-2027-CL-VI-1994-08-18-Deutch-DRB-Options-Chronology.csv
 4b269d1dae6eacde3e629000e96dfa10f835d45814830c95bb4fe4178f842af9  packets/GIG-2027-CL-VI-1994-08-18-Deutch-DRB-Options-Chronology.xlsx
+3a9e6c2d6b157a44ad7ff070c16497c37a05d18b1a233c67b588bbafc4185584  packets/GIG-2027-CL-VI-1994-01-13-Aspin-Assignment-Policy-Annotation-Sheets.docx
+f3b0c3cffd70fc744c52307e1a6da370eadb6c1a9be53bcc256fdde80d84f736  packets/GIG-2027-CL-VI-1994-01-13-Aspin-Assignment-Policy-Chronology.xlsx
+8b54d94732826262197a530c8378f70d87c0b564bfa5491d678415b7c65664f2  packets/GIG-2027-CL-VI-1994-01-13-Aspin-Assignment-Policy-Chronology.csv
