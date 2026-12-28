@@ -1,7 +1,7 @@
 d6a0d3a05df58122df018f0261b6f27315af2150cbd8ece9d54f1fee609afb26  Clinton-FRUS-Volume-VI-Working-Spine.docx
 8f6aec9c24a3a3a5ab2f878f9fcea0492e7ea853449edba73a19b7867ee8c57b  Clinton-FRUS-Volume-VII-Working-Spine.docx
 523d1fbf3b929c8ea87343c632e1a0bef8231cda30fb33671f144e1b85c7878e  Clinton-FRUS-Volume-VIII-Working-Spine.docx
-49b5ac9b309d4c87a9397f7b7b2dac3b2822b4e9836aaec65e8f952356db9f5e  Clinton-Source-Register-OPEN-SIDE.csv
+4631537349af5096f7ec784af2d077e1665dc06cf5deed3abbe4371607c3725d  Clinton-Source-Register-OPEN-SIDE.csv
 5e65f90e9621dcfb4ae1e0985e449ba5c27418ecacd4db51864e30e5fa1b84fa  packets/CL-VIII-001-1997-03-17-Helsinki.pdf
 6f0d7ea64971bc5ad2307de1c58c416e0bcf9363c5402ca802dddea6b18d9cc0  packets/CL-VIII-002-1997-03-19-Helsinki.pdf
 ca85f6b899301aab51c5bed9b6cbe624bb3380d42c7490129f2a541f4f8cda31  packets/CL-VII-029-1993-02-18-HEU-Agreement.pdf
@@ -27,3 +27,11 @@ e6ba8d2082aada0300442ebe5ef052af6f3264cea9f3334885121b9b395ba0cc  packets/GIG-20
 3c89b2e4b7ae625b4c72bae345cd365b8d8cd2128918ac26bb8fe325a6f27e1d  packets/GIG-2027-CL-VI-059-1995-07-13-BRAC-Approval-Annotation-Sheets.docx
 6939fc46985db74ca0160baba315a3b18a80ce6f01b9da845aeee2f8a2977d36  packets/GIG-2027-CL-VI-059-1995-07-13-BRAC-Approval-Chronology.xlsx
 6b9783fe31342c6b36a64c2f1b8e147ee4e9b970312bdb5a171f498fdfb75294  packets/GIG-2027-CL-VI-059-1995-07-13-BRAC-Approval-Chronology.csv
+a9baf57df7e9677dbf51d3f58bfb9d114b9c84b8227f2c6f53cedcb0d309a713  packets/CL-VII-054-1995-03-06-NPT-Public-Statement-Packet.pdf
+4f4b0a8e5c9a93e425806b3761122d134a3d76470f8e7272d52caa694fc337d0  packets/GIG-2027-CL-VII-054-1995-03-06-NPT-Public-Statement-Annotation-Sheets.docx
+f7be8f5aa9069a7c175f63ca28374dacb9628dd4ea0d21a967020d9b6c7d7d80  packets/GIG-2027-CL-VII-054-1995-03-06-NPT-Public-Statement-Chronology.xlsx
+62360b299d70571c842af3057c656b3804ab295d7a168e2e510e05806f1480ea  packets/GIG-2027-CL-VII-054-1995-03-06-NPT-Public-Statement-Chronology.csv
+d9cd2668d2c638e5f5758b3bc230d088b8bb5a14f10475972e897bb10110ae3f  packets/CL-VII-055-1995-05-11-NPT-Public-Statement-Packet.pdf
+ab207fc5633a2f0998b63c0f58ee1e7dcd6853f57ae099417874ac25138db91a  packets/GIG-2027-CL-VII-055-1995-05-11-NPT-Public-Statement-Annotation-Sheets.docx
+e85de7791013e58ba57b14df07b723a4d0042bd145ef7c25aca4dac2d095a856  packets/GIG-2027-CL-VII-055-1995-05-11-NPT-Public-Statement-Chronology.xlsx
+1db43dc1363e4e94104bc8b44e669e3335ed6c16c739da13f03452be883d563f  packets/GIG-2027-CL-VII-055-1995-05-11-NPT-Public-Statement-Chronology.csv
