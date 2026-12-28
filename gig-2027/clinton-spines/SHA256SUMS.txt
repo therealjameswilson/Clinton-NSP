@@ -1,7 +1,7 @@
 d6a0d3a05df58122df018f0261b6f27315af2150cbd8ece9d54f1fee609afb26  Clinton-FRUS-Volume-VI-Working-Spine.docx
 8f6aec9c24a3a3a5ab2f878f9fcea0492e7ea853449edba73a19b7867ee8c57b  Clinton-FRUS-Volume-VII-Working-Spine.docx
 523d1fbf3b929c8ea87343c632e1a0bef8231cda30fb33671f144e1b85c7878e  Clinton-FRUS-Volume-VIII-Working-Spine.docx
-0314e42c94b01ca74bae17cfbcb8d93ad74dfd7715404e248fb2e7338010bcfc  Clinton-Source-Register-OPEN-SIDE.csv
+eae80a2ea62ef8677e886593f7685840c26285d8a77a0122a1eb02173cf42e94  Clinton-Source-Register-OPEN-SIDE.csv
 5e65f90e9621dcfb4ae1e0985e449ba5c27418ecacd4db51864e30e5fa1b84fa  packets/CL-VIII-001-1997-03-17-Helsinki.pdf
 6f0d7ea64971bc5ad2307de1c58c416e0bcf9363c5402ca802dddea6b18d9cc0  packets/CL-VIII-002-1997-03-19-Helsinki.pdf
 ca85f6b899301aab51c5bed9b6cbe624bb3380d42c7490129f2a541f4f8cda31  packets/CL-VII-029-1993-02-18-HEU-Agreement.pdf
@@ -18,7 +18,7 @@ a4ba435a9f05a4c07a145914591b8169c52619b617a9d46a369f104ebf4eae16  packets/GIG-20
 3a9e6c2d6b157a44ad7ff070c16497c37a05d18b1a233c67b588bbafc4185584  packets/GIG-2027-CL-VI-1994-01-13-Aspin-Assignment-Policy-Annotation-Sheets.docx
 f3b0c3cffd70fc744c52307e1a6da370eadb6c1a9be53bcc256fdde80d84f736  packets/GIG-2027-CL-VI-1994-01-13-Aspin-Assignment-Policy-Chronology.xlsx
 8b54d94732826262197a530c8378f70d87c0b564bfa5491d678415b7c65664f2  packets/GIG-2027-CL-VI-1994-01-13-Aspin-Assignment-Policy-Chronology.csv
-d084f3a22799e7e7edaed8ddbcecef2168b674d7622cef08cb2cb56c327eb7e9  index.html
+2c2e0b4e4ca84355c766a1d34a8e0dcea6c19684303c80ba3d864abbf31fcce0  index.html
 1f807fbc2b7879c3a04cac1b2531da7e70cfc4ff322476b57a73cd1ce446ce87  packets/GIG-2027-CL-VIII-019-1999-06-25-CWC-Implementation-Packet.pdf
 e5d7551ad12566899faad0ecd12b53c2e3fe407d89c1a8391f34e6ef424822f3  packets/GIG-2027-CL-VIII-019-1999-06-25-CWC-Implementation-Chronology.xlsx
 20595f73d7e7a1fa178a10609cd7ceafef21a1b753e8b3063d93123e47eba421  packets/GIG-2027-CL-VIII-019-1999-06-25-CWC-Implementation-Chronology.csv
@@ -43,3 +43,7 @@ eef316a7cfb7c07dd66cc250ec924c0c9a8b512e819bbcc4e3125acd07614292  packets/CL-VII
 c5aa7d1b5357cd48c8c648e4852a5f18f1f1d3082eba025833764a7c004cecdd  packets/GIG-2027-CL-VIII-034-EO13159-Annotation-Sheets.docx
 6a89a9227cca5fd7175766bbbf0460dbbd213abee8544449310fd82950c51319  packets/GIG-2027-CL-VIII-034-EO13159-Chronology.csv
 01c4295f229f2458ba56337095ad52703184deae9f73fee8f9fbf6340f09e8e0  packets/GIG-2027-CL-VIII-034-EO13159-Chronology.xlsx
+114753fc0aa6e756e2ecd5e182b7dd3d5f26c43315ce87bbe7ca64f48737cb3e  packets/CL-VIII-016-1997-04-25-CWC-Senate-Packet.pdf
+aae2df2774dfbaaa5f55945f2f51bad397273f1d7d85e9dcde89ae2a7978d884  packets/GIG-2027-CL-VIII-016-1997-04-25-CWC-Senate-Annotation-Sheets.docx
+ea0b74d3aee383ec451fbcedcce428558ed3aa95e1cba8614e6ee7f5c6dd3302  packets/GIG-2027-CL-VIII-016-1997-04-25-CWC-Senate-Chronology.csv
+0e9487d53753252df54f91ede029bc92013653e1c433e88b44982074f690296b  packets/GIG-2027-CL-VIII-016-1997-04-25-CWC-Senate-Chronology.xlsx
